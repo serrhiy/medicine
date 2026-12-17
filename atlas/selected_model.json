@@ -1,0 +1,13 @@
+{
+ "encoders": {
+  "macro": "dinov2_s",
+  "micro": "dinov2_s+kaiko_s16"
+ },
+ "use_sift": true,
+ "views": true,
+ "why": "see reports/models.md: DINOv2-S is best for gross photos; for histology the DINOv2-S + Kaiko ViT-S/16 ensemble keeps DINOv2's same-snapshot accuracy and adds the pathology model's generalisation to other photos and its out-of-atlas rejection; a linear probe (logistic regression on frozen embeddings + 8 augmentations per reference, weight 0.02) helps micro; after adding the workbooks (2-3 photos per entry) it also helps macro a little (reports/eval.md, variant macro_probe)",
+ "probe": {
+  "macro": 0.02,
+  "micro": 0.02
+ }
+}

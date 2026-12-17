@@ -1,0 +1,21 @@
+# generated from data/raw by `python -m atlas.ingest` - never commit
+data/raw/
+data/catalog/
+data/index/
+data/external/
+data/negatives/
+data/extra/*
+!data/extra/README.md
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+reports/eval_rows.json
+reports/*.log
+*.log
+.DS_Store
+.idea/
+.vscode/

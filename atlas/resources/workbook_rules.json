@@ -1,0 +1,209 @@
+{
+ "_comment": "Manual decisions for atlas.enrich (reviewed by eye). list_links: exam-list number -> atlas entry ids that are the same specimen although the names differ; list_no_link: numbers whose closest atlas name is a different specimen; row_label_tables: tables whose images are named by the first column of their row; image_overrides: per workbook image (pdf name contains, page, xref) -> title/kind or skip. name_aliases: workbook caption -> the name used in the atlas/list. name_prefix_aliases: caption starting with ... -> [name, kind]. list_same: exam number -> another exam number naming the same specimen.",
+ "list_links": {
+  "5": [
+   "macro_023"
+  ],
+  "6": [
+   "micro_013"
+  ],
+  "13": [
+   "micro_067"
+  ],
+  "20": [
+   "macro_016"
+  ],
+  "25": [
+   "macro_010"
+  ],
+  "105": [
+   "micro_004"
+  ],
+  "117": [
+   "macro_060"
+  ],
+  "126": [
+   "micro_035"
+  ],
+  "127": [
+   "macro_020"
+  ],
+  "132": [
+   "micro_015"
+  ],
+  "135": [
+   "micro_032"
+  ],
+  "143": [
+   "micro_042"
+  ],
+  "163": [
+   "micro_084"
+  ],
+  "180": [
+   "micro_016"
+  ],
+  "205": [
+   "macro_074"
+  ],
+  "209": [
+   "macro_076"
+  ],
+  "210": [
+   "micro_097"
+  ],
+  "211": [
+   "micro_097"
+  ],
+  "218": [
+   "micro_007"
+  ],
+  "253": [
+   "micro_095"
+  ],
+  "260": [
+   "macro_082"
+  ],
+  "283": [
+   "macro_053"
+  ],
+  "308": [
+   "micro_062"
+  ],
+  "310": [
+   "micro_063"
+  ],
+  "318": [
+   "macro_084"
+  ],
+  "340": [
+   "micro_103"
+  ],
+  "353": [
+   "macro_093"
+  ],
+  "120": [
+   "macro_061"
+  ],
+  "169": [
+   "micro_086"
+  ],
+  "171": [
+   "micro_086"
+  ],
+  "173": [
+   "micro_086"
+  ],
+  "228": [
+   "macro_030",
+   "micro_044"
+  ],
+  "311": [
+   "macro_083",
+   "micro_100"
+  ],
+  "331": [
+   "micro_077"
+  ],
+  "224": [
+   "micro_092"
+  ],
+  "225": [
+   "micro_092"
+  ],
+  "159": [
+   "macro_072"
+  ]
+ },
+ "list_no_link": [
+  18,
+  71,
+  72,
+  74,
+  77,
+  80,
+  81,
+  82,
+  83,
+  84,
+  86,
+  90,
+  98,
+  138,
+  140,
+  142,
+  148,
+  156,
+  157,
+  159,
+  236,
+  243,
+  254,
+  256,
+  291,
+  292,
+  300,
+  303,
+  305,
+  325,
+  343,
+  377
+ ],
+ "row_label_tables": [
+  {
+   "heading_contains": "інфаркт",
+   "title_prefix": "ІМ ",
+   "macro_if_column_below": 0.6
+  }
+ ],
+ "image_overrides": [
+  {
+   "pdf": "РЗ_1.5. Хронічне запалення_2025.pdf",
+   "page": 5,
+   "xref": 31,
+   "skip": true,
+   "why": "drawing/diagram, not a specimen photo"
+  },
+  {
+   "pdf": "РЗ_2.5. Патоморфологія імунної системи 2023.pdf",
+   "page": 5,
+   "xref": 36,
+   "skip": true,
+   "why": "drawing/diagram, not a specimen photo"
+  }
+ ],
+ "name_aliases": {
+  "Меланома": "Меланома шкіри",
+  "Персневидно-клітинний рак шлунка": "Перснеподібноклітинний рак шлунку",
+  "Фіброаденома молочної залози": "Фіброаденома грудної залози",
+  "Мікроскопічна будова нирки в нормі": "Нормальна мікроскопічна будова нирки",
+  "Хвороба Педжета молочної залози": "Хвороба Педжета",
+  "Еозинофільний": "Еозинофільний міокардит",
+  "Нейтрофільний": "Нейтрофільний міокардит",
+  "Різновид Лімфоцитарний": "Лімфоцитарний міокардит",
+  "Різновид Гранульоматозний": "Гранульоматозний міокардит",
+  "Дилатаційна": "Дилатаційна кардіоміопатія",
+  "Рестриктивна": "Рестриктивна кардіоміопатія",
+  "Дифузна В-великоклітинна лімфома. Лімфатичний вузол": "ДБКЛ CD20",
+  "Макроскопічні ознаки скарлатини": "Скарлатина",
+  "Ендометріоїдна карцинома ендометрію": "Ендометріоїдна аденокарцинома ендометрію",
+  "Helicobacter pylori": "H. pylori в шлунковій залозі",
+  "MALT-лімфома шлунка: лімфоепітеліальні ураження": "MALT-лімфома"
+ },
+ "name_prefix_aliases": {
+  "А. Розгляньте зображення мікропрепаратів ішемічного інфаркту": [
+   "Ішемічний інфаркт головного мозку",
+   "micro"
+  ],
+  "А. Розгляньте зображення мікропрепаратів крововиливів у голо": [
+   "Крововилив у головний мозок",
+   "micro"
+  ]
+ },
+ "list_same": {
+  "79": 80,
+  "75": 74,
+  "268": 278,
+  "280": 281
+ }
+}
